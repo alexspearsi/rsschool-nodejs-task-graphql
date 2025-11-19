@@ -1,6 +1,6 @@
 ## Assignment: Graphql
 
-### Tasks:  
+### Tasks:   
 
 1. Add logic to the graphql endpoint at: ./src/routes/graphql.  
    Constraints and logic for GQL queries should align with the existing RESTful implementation.  
